@@ -1,0 +1,125 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.navbar {
+    display: flex;
+color: white;
+background-color: black;
+height: 40px;
+align-items: center;
+
+
+}
+.navbar ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    font-size: 15px;
+    margin-left: 20px;
+}
+.bodyimg{
+    width: 100%;
+}
+img{
+    width: 100%;
+}
+.textcontent{
+    
+margin-top: 5%;
+    margin-left: 25%;
+    margin-right: 25%;
+}
+h1{
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    padding: 10px;
+}
+h3{
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+.cardcontent{
+    display: grid;
+     grid-template-columns: repeat(3, 1fr);
+    margin-top: 5%;
+    margin-left: 25%;
+    margin-right: 25%;
+    margin-bottom: 2%;
+}
+.card{
+    height: 240px;
+    width: 180px;
+
+}
+h4{
+    display: flex;
+    justify-content: center;
+    padding: 7px;
+}
+.contactdetail{
+    display: grid;
+     grid-template-columns: repeat(2, 1fr);
+}
+.contactform{
+padding: 5px;
+}
+form{
+    
+    border: 1px solid #333;
+    padding: 5px;
+    width: 170px;
+    margin: 8px;
+    
+}
+.nameform{
+    display: flex;
+    gap: 6px;
+}
+.contactdetail{
+    margin-top: 5%;
+    margin-left: 15%;
+    margin-right: 25%;
+    margin-bottom: 5%;
+}
+.contacttext{
+    font-size: 19px;
+    margin-left: 130px;
+    margin-top: 13px;
+    
+}
+#mge{
+    width: 375px;
+}
+button{
+    background-color: black;
+    width: 70px;
+    padding: 10px;
+    font-size: 15px;
+    margin-left: 73%;
+    color: white;
+}
+h4{
+    display: flex;
+    justify-content: center;
+}
+.icons{
+   
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    align-items: center;
+    size: 400px;
+    font-size: 25px;
+}
+.icon{
+     height: 150px;
+     margin-top: 6%;
+}
+#copy{
+    display: flex;
+    justify-content: center;
+    margin-top: 5px;
+}
